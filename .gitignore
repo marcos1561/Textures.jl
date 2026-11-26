@@ -1,1 +1,6 @@
 /Manifest*.toml
+__pycache__
+/dev/
+
+.owncloud*
+.sync*

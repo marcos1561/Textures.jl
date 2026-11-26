@@ -1,6 +1,12 @@
-using Textures
-using Test
+using Textures, Grids, StaticArrays, LinearAlgebra, Random, Test
 
 @testset "Textures.jl" begin
-    # Write your tests here.
+    include("data.jl")
+    include("links.jl")
+    include("binning.jl")
+    include("tensors.jl")
+    include("analysis.jl")
+    include("python_reference.jl")
+    include("performance.jl")
+    include("plotting.jl")
 end

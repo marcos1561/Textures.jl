@@ -1,13 +1,30 @@
 name = "Textures"
 uuid = "58edcdaa-16c4-40a2-abf2-6ee69b966f68"
-authors = ["Marcos Pasa"]
 version = "1.0.0-DEV"
+authors = ["Marcos Pasa"]
+
+[workspace]
+projects = ["test"]
+
+[deps]
+Grids = "06170bf5-79d2-40ce-bd7f-1652db371dcd"
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+MiniQhull = "978d7f02-9e05-4691-894f-ae31a51d76ca"
+StaticArrays = "90137ffa-7385-5640-81b9-e52037218182"
+
+[weakdeps]
+Makie = "ee78f7c6-11fb-53f2-987a-cfe4a2b5a57a"
+
+[sources]
+Grids = {rev = "main", url = "https://github.com/marcos1561/Grids.jl.git"}
+
+[extensions]
+TexturesMakieExt = "Makie"
 
 [compat]
+Grids = "1"
+LinearAlgebra = "1"
+Makie = "0.24"
+MiniQhull = "0.4"
+StaticArrays = "1"
 julia = "1.12"
-
-[extras]
-Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
-
-[targets]
-test = ["Test"]

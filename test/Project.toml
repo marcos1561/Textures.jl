@@ -1,0 +1,19 @@
+[deps]
+CairoMakie = "13f3f980-e62b-5c42-98c6-ff1f3baf88f0"
+Grids = "06170bf5-79d2-40ce-bd7f-1652db371dcd"
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+Makie = "ee78f7c6-11fb-53f2-987a-cfe4a2b5a57a"
+Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
+StaticArrays = "90137ffa-7385-5640-81b9-e52037218182"
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+TOML = "fa267f1f-6049-4f14-aa54-33bafae1ed76"
+Textures = "58edcdaa-16c4-40a2-abf2-6ee69b966f68"
+
+[sources]
+Textures = {path = ".."}
+Grids = {rev = "main", url = "https://github.com/marcos1561/Grids.jl.git"}
+
+[compat]
+CairoMakie = "0.15"
+Makie = "0.24"
+julia = "1.12"
